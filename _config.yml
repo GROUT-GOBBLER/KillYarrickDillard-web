@@ -16,7 +16,8 @@ title: KILL YARRICK DILLARD
 author: Yarrick Dillard
 
 #url stuff
-url: https://grout-gobbler.github.io/KillYarrickDillard-web/
+baseurl: "/KillYarrickDillard-web"
+url: https://grout-gobbler.github.io   
 
 
 ################
